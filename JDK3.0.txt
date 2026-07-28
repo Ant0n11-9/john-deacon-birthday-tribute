@@ -1,0 +1,2793 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>
+John Deacon | The Quiet Bassist Behind Queen
+</title>
+
+
+<style>
+
+
+body {
+
+margin:0;
+padding:0;
+background:#F5F1EA;
+font-family:"Times New Roman", "STZhongsong", "华文中宋", "SimSun", "宋体", serif;
+color:#171717;
+
+}
+
+
+.container {
+
+width:600px;
+max-width:600px;
+margin:auto;
+background:#F5F1EA;
+
+}
+
+
+
+img {
+
+max-width:100%;
+display:block;
+
+}
+
+
+/* ---------- COVER ---------- */
+
+
+.cover {
+
+background:#111111;
+padding:40px 35px;
+text-align:center;
+
+}
+
+
+.cover-image {
+
+width:100%;
+margin-bottom:35px;
+
+}
+
+
+
+.main-title {
+
+font-family:"Times New Roman", "STZhongsong", "华文中宋", "SimSun", "宋体", serif;
+font-size:40px;
+line-height:1.2;
+color:#F5F1EA;
+margin:0;
+
+}
+
+
+
+.cn-title {
+
+font-family:"Times New Roman", "STZhongsong", "华文中宋", "SimSun", "宋体", serif;
+font-size:28px;
+color:#C8A45D;
+margin-top:15px;
+
+}
+
+
+
+.subtitle {
+
+font-size:14px;
+letter-spacing:4px;
+color:#F5F1EA;
+margin-top:25px;
+
+}
+
+
+
+.date {
+
+margin-top:35px;
+font-size:12px;
+letter-spacing:2px;
+color:#C8A45D;
+
+}
+
+
+
+
+
+/* ---------- SECTION ---------- */
+
+
+.section {
+
+padding:45px 35px;
+
+}
+
+
+
+.section-title {
+
+font-family:"Times New Roman", "STZhongsong", "华文中宋", "SimSun", "宋体", serif;
+font-size:30px;
+margin-bottom:8px;
+
+}
+
+
+.section-label {
+
+font-size:12px;
+letter-spacing:3px;
+color:#7A2525;
+text-transform:uppercase;
+margin-bottom:25px;
+
+}
+
+
+
+.text {
+
+font-size:15px;
+line-height:1.8;
+color:#333333;
+
+}
+
+
+
+
+
+/* ---------- QUOTE ---------- */
+
+
+.quote {
+
+background:#151515;
+padding:30px;
+text-align:center;
+margin-top:35px;
+
+}
+
+
+.quote-main {
+
+font-family:"Times New Roman", "STZhongsong", "华文中宋", "SimSun", "宋体", serif;
+font-size:22px;
+line-height:1.5;
+color:#F5F1EA;
+
+}
+
+
+.quote-author {
+
+margin-top:15px;
+font-size:12px;
+letter-spacing:2px;
+color:#C8A45D;
+
+}
+
+
+
+
+
+
+/* ---------- TIMELINE ---------- */
+
+
+.timeline {
+
+background:white;
+padding:25px;
+
+}
+
+
+.timeline-year {
+
+font-family:"Times New Roman", "STZhongsong", "华文中宋", "SimSun", "宋体", serif;
+font-size:25px;
+color:#7A2525;
+
+}
+
+
+
+.timeline-title {
+
+font-size:16px;
+font-weight:bold;
+margin-top:5px;
+
+}
+
+
+.timeline-text {
+
+font-size:14px;
+line-height:1.6;
+color:#555;
+margin-top:8px;
+
+}
+
+
+
+/* ---------- CARD ---------- */
+
+
+.card {
+
+background:white;
+padding:20px;
+margin-top:25px;
+
+}
+
+
+
+.card-title {
+
+font-family:"Times New Roman", "STZhongsong", "华文中宋", "SimSun", "宋体", serif;
+font-size:22px;
+
+}
+
+
+.card-text {
+
+font-size:14px;
+line-height:1.7;
+color:#444;
+
+}
+
+
+.gold {
+
+color:#C8A45D;
+
+}
+
+
+
+
+/* ---------- FINAL TYPOGRAPHY POLISH ---------- */
+body {
+    text-align: left;
+    word-break: break-word;
+}
+
+.text, .card-text, .timeline-text {
+    text-indent: 2em;
+    letter-spacing: 0.02em;
+}
+
+.card-title, .timeline-title, .section-title, .main-title, .cn-title {
+    text-indent: 0;
+}
+
+.easter-egg {
+    font-family:"Times New Roman", serif;
+    font-size:10px;
+    opacity:0.35;
+    letter-spacing:2px;
+    text-align:center;
+    margin-top:25px;
+}
+
+</style>
+
+
+</head>
+
+
+
+<body>
+
+
+
+<div class="container">
+
+
+
+<!-- ================= COVER ================= -->
+
+
+<div class="cover">
+
+
+alt="John Deacon">
+
+
+<h1 class="main-title">
+
+John Deacon
+
+</h1>
+
+
+<div class="cn-title">
+
+约翰·迪肯
+
+</div>
+
+
+
+<div class="subtitle">
+
+<img src="https://origin.picgo.net/2026/07/20/p22bassist200b2fb73201263a.jpeg" alt="p22bassist" border="0">
+
+</div>
+
+
+
+<div class="date">
+
+August 19th, 1951
+
+</div>
+
+
+</div>
+
+
+
+
+
+<!-- ================= INTRO ================= -->
+
+
+<div class="section">
+
+
+<div class="section-title">
+
+缄默的贝斯手
+
+</div>
+
+
+
+<div class="section-label">
+
+The Quiet Genius Behind Queen
+
+</div>
+
+
+
+<div class="text">
+
+
+在皇后乐队的成员中，
+（人们都觉得）约翰·迪肯总是那个最安静的人。他很少站在舞台中间，但他的贝斯旋律、作词作曲，和他的音乐才能是皇后乐队不可或缺的一部分。
+（官话套话开篇）
+
+<br><br>
+
+
+看到你直接就喊约翰·迪肯，我心里咯噔一下，您是怎么想的呢？约翰·迪肯也是您能直呼其名的？他是贝斯手、工程师、调音师、架子鼓演奏者、吉他演奏者，和最爱把玩设备之人，是姆们心里最柔软的地方，这名字太重，您承担不了在这名字后面付出的一切，请您尊称他一声老师，谢谢！
+
+
+</div>
+
+
+
+
+
+
+<div class="quote">
+
+
+<div class="quote-main">
+
+"He was quiet,
+but full of passion."
+
+</div>
+
+
+<div class="quote-author">
+
+— Freddie Mercury
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+
+<!-- ================= WHO IS JOHN ================= -->
+
+
+<div class="section">
+
+
+<div class="section-title">
+
+Who Is John Deacon? 
+
+</div>
+<div class="section-title">
+
+约翰·迪肯，何许人也？
+
+</div>
+
+<div class="section-label">
+
+More Than A Bass Player!
+
+</div>
+
+<div class="section-label">
+
+不只是个贝斯手！
+
+</div>
+
+<div class="text">
+
+
+1971年，约翰·迪肯正式加入了皇后乐队。从此，传奇即将开始……我们都知道他是皇后乐队的贝斯手，
+但他同时也是一个很有才华的作词、作曲者，和乐手。
+
+
+<br><br>
+
+
+他参与的作品中有很多皇后乐队最著名的歌曲：
+
+</div>
+
+
+
+
+<div class="card">
+
+
+<div class="card-title">
+
+You're My Best Friend
+
+</div>
+
+
+<div class="card-text">
+
+关于爱和友情——1976.
+</div>
+
+
+</div>
+
+
+
+
+<div class="card">
+
+
+<div class="card-title">
+
+Another One Bites The Dust
+
+</div>
+
+
+<div class="card-text">
+
+摇滚乐史上最著名的贝斯旋律之一——1980.
+
+</div>
+
+
+</div>
+
+
+
+
+<div class="card">
+
+
+<div class="card-title">
+
+I Want To Break Free
+
+</div>
+
+
+<div class="card-text">
+
+象征自由、冲破束缚——1984.
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+<!-- ================= EARLY LIFE ================= -->
+
+
+<div class="section">
+
+
+<div class="section-title">
+
+Before The Legend
+在传奇之前
+
+</div>
+
+
+<div class="section-label">
+
+The Beginning Of A Journey 奇旅的开始
+
+</div>
+
+
+
+<a href="https://www.picgo.net/image/p23young.4qWWj7"><img src="https://origin.picgo.net/2026/07/20/p23young5e1fc739cd0b9cbc.jpeg" alt="p23young" border="0"></a>青涩的少年迪小肯
+
+
+
+<div class="card">
+
+
+<div class="card-title">
+
+卖报男孩和他的第一把吉他
+
+</div>
+
+
+
+<div class="card-text">
+
+
+在成名和开体育馆演唱会之前，约翰·迪肯只是一个对音乐很有些热忱的青少年。
+在他十三四岁的时候，他通过送报纸赚了点钱，然后买了他的第一把木吉他，和他的朋友一起开始“制造噪音”。
+——这把乐器成为了他音乐旅程上的第一步。
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+
+<!-- ================= FIRST BAND ================= -->
+
+
+<div class="section">
+
+
+
+<div class="timeline">
+
+
+<div class="timeline-year">
+
+1960s
+
+</div>
+
+
+<div class="timeline-title">
+
+The Opposition 反对派
+
+</div>
+
+
+<div class="timeline-text">
+
+
+14岁的时候，约翰有了他的第一个乐队——和理查德·杨、奈杰尔·布伦，还有克莱夫·卡斯尔丁一起。
+
+他最开始担任的是节奏吉他手，直到贝斯手克莱夫的水平太差劲，也没什么心思再继续。
+
+
+</div>
+
+
+</div>
+
+
+
+
+<div class="timeline">
+
+
+<div class="timeline-year">
+
+The Bass Journey他开始贝斯了
+
+</div>
+
+
+<div class="timeline-title">
+
+Finding His Voice   找到他的声音（尽管他不是“非要用吉他才能讲话”的slash）
+<br>
+</div>
+
+
+<div class="timeline-text">
+
+
+ 书接上回——于是，我们的约翰开始转向贝斯了。
+
+“没人能想到，那个害羞的少年，在慢慢攒钱要还给我的少年，终有一天会成为摇滚乐史上最著名的贝斯手之一。”
+
+
+</div>
+
+
+
+
+
+
+
+<div class="timeline">
+
+
+</div>
+</div>
+  
+
+</div>
+ 
+
+
+
+
+
+
+
+
+
+
+<!-- PART 2 CONTINUES -->
+<!-- ================= PHOTO ARCHIVE ================= -->
+
+
+<div class="section">
+
+
+<div class="section-title">
+
+约翰·迪肯的很多面孔——字面意义上的很多张面孔
+
+</div>
+
+
+<div class="section-label">
+
+Moments Beyond The Spotlight聚光灯内外
+
+</div>
+
+
+
+<div class="text">
+
+他肯定不止是个缄默的贝斯手啦（尽管我们很爱说这个）
+
+乐手这个身份之外的他，
+其实是个挺幽默、有好奇心和创造力，并且挺暖心的人。
+</div>
+
+
+
+<br>
+
+
+
+<!-- PHOTO GRID START -->
+
+
+<table width="100%" cellspacing="12">
+
+
+
+<tr>
+
+
+<td width="50%">
+
+
+<img src="https://origin.picgo.net/2026/07/20/p1_dringking36d52517b9e1284f.jpeg" alt="p1 dringking" border="0">
+
+
+<div class="card">
+
+
+<div class="card-title">
+喝酒
+</div>
+
+
+<div class="card-text">
+
+谁还记得我们迪小肯一开始烟酒不沾来着……
+
+</div>
+
+
+</div>
+
+
+</td>
+
+
+
+<td width="50%">
+
+
+<a href="https://www.picgo.net/image/p2-smiling.4qofQl"><img src="https://origin.picgo.net/2026/07/20/p2_smiling35dc0965a2550966.jpeg" alt="p2 smiling" border="0"></a>
+
+
+<div class="card">
+
+
+<div class="card-title">
+微笑迪肯
+</div>
+
+
+<div class="card-text">
+
+他很好看
+
+</div>
+
+
+</div>
+
+
+</td>
+
+
+</tr>
+
+
+
+
+
+<tr>
+
+
+<td>
+
+
+<a href="https://www.picgo.net/image/p3-staring.4qoBJw"><img src="https://origin.picgo.net/2026/07/20/p3_staring2b4f57ecf832e39c.jpeg" alt="p3 staring" border="0"></a>
+
+
+<div class="card">
+
+<div class="card-title">
+*盯*
+</div>
+
+
+<div class="card-text">
+
+英国老奶
+
+</div>
+
+</div>
+
+
+</td>
+
+
+
+<td>
+
+
+<a href="https://www.picgo.net/image/p17group.4qomlu"><img src="https://origin.picgo.net/2026/07/20/p17group0b880065527ab9ef.jpeg" alt="p17group" border="0"></a>
+
+
+<div class="card">
+
+
+<div class="card-title">
+在一起
+
+</div>
+
+
+<div class="card-text">
+
+这是他们的岁月
+
+</div>
+
+
+</div>
+
+
+</td>
+
+
+
+</tr>
+
+
+
+
+
+
+<tr>
+
+
+<td>
+
+
+<a href="https://www.picgo.net/image/p5-thumbsup.4qoOeM"><img src="https://origin.picgo.net/2026/07/20/p5_thumbsup5bb25b813b7aba89.jpeg" alt="p5 thumbsup" border="0"></a>
+
+
+<div class="card">
+
+<div class="card-title">
+大拇指
+
+</div>
+
+
+<div class="card-text">
+
+我觉得我捏得很可爱呀！
+
+</div>
+
+</div>
+
+
+</td>
+
+
+
+
+<td>
+
+
+<a href="https://www.picgo.net/image/p6.4qoPAK"><img src="https://origin.picgo.net/2026/07/20/p6f199e12b9d2f6c5e.jpeg" alt="p6" border="0"></a>
+
+
+<div class="card">
+
+<div class="card-title">
+挤眉弄眼
+
+</div>
+
+
+<div class="card-text">
+
+我最喜欢的表情之一
+
+</div>
+
+</div>
+
+
+</td>
+
+
+</tr>
+
+
+
+
+
+
+<tr>
+
+
+<td>
+
+
+<a href="https://www.picgo.net/image/p7-goofy.4qonXy"><img src="https://origin.picgo.net/2026/07/20/p7_goofycce19b028cced967.jpeg" alt="p7 goofy" border="0"></a>
+
+
+<div class="card">
+
+
+<div class="card-title">
+依旧传神的捏
+
+</div>
+
+
+<div class="card-text">
+
+猜猜他想说什么呢？
+
+</div>
+
+
+</div>
+
+
+</td>
+
+
+
+
+<td>
+
+
+<a href="https://www.picgo.net/image/p8-happy.4qo75Y"><img src="https://origin.picgo.net/2026/07/20/p8_happyf854a17dd9772947.jpeg" alt="p8 happy" border="0"></a>
+
+<div class="card">
+
+
+<div class="card-title">
+*喜悦和爱*
+
+</div>
+
+
+<div class="card-text">
+
+也是我的爱用之一
+
+</div>
+
+
+</div>
+
+
+</td>
+
+
+</tr>
+
+
+
+
+
+<tr>
+
+
+<td>
+
+
+<img src="https://origin.picgo.net/2026/07/27/light-in-your-eyes.62acfb5c8e1fcc76.jpeg" alt="light in your eyes." border="0">
+
+<div class="card">
+
+
+<div class="card-title">
+Light in your eyes...（非贬义）
+
+</div>
+
+
+<div class="card-text">
+
+我会用dorky这个词来形容他。
+
+</div>
+
+
+</div>
+
+
+</td>
+
+
+
+
+<td>
+
+
+<a href="https://www.picgo.net/image/p11-mechanicguy.4qoMAp"><img src="https://origin.picgo.net/2026/07/20/p11_mechanicguy01c0e7d98856decf.jpeg" alt="p11 mechanicguy" border="0"></a>
+
+
+<div class="card">
+
+
+<div class="card-title">
+爱旋钮的家伙
+
+</div>
+
+
+<div class="card-text">
+
+其实是认真的师傅（师傅你是做什么工作的）
+</div>
+
+
+</div>
+
+
+</td>
+
+
+</tr>
+
+
+
+
+
+<tr>
+
+
+<td>
+
+
+<a href="https://www.picgo.net/image/p12-silly.4qou1h"><img src="https://origin.picgo.net/2026/07/20/p12_silly15a1c48c63a41fcb.jpeg" alt="p12 silly" border="0"></a>
+
+
+<div class="card">
+
+
+<div class="card-title">
+傻
+
+</div>
+
+
+<div class="card-text">
+
+好帽子
+
+</div>
+
+
+</div>
+
+
+</td>
+
+
+
+
+<td>
+
+
+<a href="https://www.picgo.net/image/p13bassist.4qo9jG"><img src="https://origin.picgo.net/2026/07/20/p13bassistd4812777f07c3c5c.jpeg" alt="p13bassist" border="0"></a>
+
+
+<div class="card">
+
+
+<div class="card-title">
+贝斯手
+
+</div>
+
+
+<div class="card-text">
+
+皇后乐队的心跳声
+
+</div>
+
+
+</div>
+
+
+</td>
+
+
+</tr>
+
+
+
+
+
+
+<tr>
+
+
+<td>
+
+
+<a href="https://www.picgo.net/image/p15-withfreddie.4qoaC4"><img src="https://origin.picgo.net/2026/07/20/p15_withfreddie5d5cdb6cafe5b170.png" alt="p15 withfreddie" border="0"></a>
+
+
+<div class="card">
+
+
+<div class="card-title">
+和弗莱迪在一起
+
+</div>
+
+
+<div class="card-text">
+
+他们是好朋友。
+
+</div>
+
+
+</div>
+
+
+</td>
+
+
+
+
+<td>
+
+
+<a href="https://www.picgo.net/image/p16-withroger.4qoAf6"><img src="https://origin.picgo.net/2026/07/20/p16_withroger3f1bf21270fc1a37.jpeg" alt="p16 withroger" border="0"></a>
+
+
+<div class="card">
+
+
+<div class="card-title">
+和罗杰在一起
+
+</div>
+
+
+<div class="card-text">
+
+找呀找呀找朋友
+
+</div>
+
+
+</div>
+
+
+</td>
+
+
+
+</tr>
+
+
+
+
+
+<tr>
+
+
+<td>
+
+
+<a href="https://www.picgo.net/image/p18-elder.4qo3xj"><img src="https://origin.picgo.net/2026/07/20/p18_elder4485215256b5ce8b.jpeg" alt="p18 elder" border="0"></a>
+
+
+<div class="card">
+
+
+<div class="card-title">
+年长
+
+</div>
+
+
+<div class="card-text">
+
+回头望
+
+</div>
+
+
+</div>
+
+
+</td>
+
+
+
+
+<td>
+
+
+<a href="https://www.picgo.net/image/p19-broccoli.4qoxrN"><img src="https://origin.picgo.net/2026/07/20/p19_broccolib34f43955d048c33.jpeg" alt="p19 broccoli" border="0"></a>
+
+
+<div class="card">
+
+
+<div class="card-title">
+一颗西蓝花
+
+</div>
+
+
+<div class="card-text">
+
+
+或者说“鸟人头”
+
+</div>
+
+
+</div>
+
+
+</td>
+
+
+</tr>
+
+
+
+
+
+<tr>
+
+
+<td>
+
+
+<a href="https://www.picgo.net/image/p20-wanttobreakfree.4qWLJf"><img src="https://origin.picgo.net/2026/07/20/p20_wanttobreakfree9c539c2f481f2a99.jpeg" alt="p20 wanttobreakfree" border="0"></a>
+
+
+<div class="card">
+
+
+<div class="card-title">
+我想要打破免费！
+
+</div>
+
+
+<div class="card-text">
+
+最出名的异装MV之一
+
+</div>
+
+
+</div>
+
+
+</td>
+
+
+
+
+<td>
+
+
+<a href="https://www.picgo.net/image/p21noidea.4qWSEi"><img src="https://origin.picgo.net/2026/07/20/p21noidea74729e0a2946ed4d.jpeg" alt="p21noidea" border="0"></a>
+
+<div class="card">
+
+
+<div class="card-title">
+不知道
+
+</div>
+
+
+<div class="card-text">
+
+因为我没想好叫这张图片什么
+
+</div>
+
+
+</div>
+
+
+</td>
+
+
+
+</tr>
+
+
+
+
+
+
+<tr>
+
+
+<td>
+
+
+<a href="https://www.picgo.net/image/4.424pG6"><img src="https://origin.picgo.net/2026/07/13/4d894e1ceddb23862.webp" alt="4" border="0"></a>
+
+
+<div class="card">
+
+
+<div class="card-title">
+依旧贝斯手
+
+</div>
+
+
+<div class="card-text">
+
+而我呢只是一个贝斯手。
+
+</div>
+
+
+</div>
+
+
+</td>
+
+
+
+
+<td>
+
+
+<a href="https://www.picgo.net/image/p23young.4qWWj7"><img src="https://origin.picgo.net/2026/07/20/p23young5e1fc739cd0b9cbc.jpeg" alt="p23young" border="0"></a>
+
+<div class="card">
+
+
+<div class="card-title">
+青少年
+
+</div>
+
+
+<div class="card-text">
+
+在一切之前
+
+</div>
+
+
+</div>
+
+
+</td>
+
+
+
+</tr>
+
+
+
+
+</table>
+
+
+</div>
+
+
+
+
+
+
+<!-- ================= SONGWRITER ================= -->
+
+
+<div class="section">
+
+
+<div class="section-title">
+
+他也是个很棒的作词/作曲者
+
+</div>
+
+
+<div class="section-label">
+
+19首他参与作词/作曲的歌
+
+</div>
+
+
+
+
+<div class="text">
+
+约翰·迪肯创作了许多皇后乐队的著名歌曲。
+
+我们常说他是沉默、内敛的，但或许也可以偶尔从他的歌曲里一窥他的想法——尽管那并不简单，我们至今不知道“哑火”和“我想要打破免费”究竟是他想说什么，只好胡乱猜测。
+
+</div>
+
+
+
+
+<br>
+
+
+
+<!-- FEATURE SONGS -->
+
+
+<div class="quote">
+
+
+<div class="quote-main">
+
+You're My Best Friend
+
+</div>
+
+
+<div class="quote-author">
+
+A Night At The Opera · 1976
+
+<br>
+
+Whenever this world is cruel to me/每当这个世界对我很坏
+<br>I got you to help me forgive/我都有你来帮我原谅
+
+</div>
+
+
+</div>
+
+
+
+
+<div class="quote">
+
+
+<div class="quote-main">
+
+Another One Bites The Dust
+
+</div>
+
+
+<div class="quote-author">
+
+The Game · 1980
+
+<br>
+
+How do you think I'm gonna get along/你怎么觉得我能过得好
+  <br>Without you, when you're gone?/当你已经离开了我？
+
+</div>
+
+
+</div>
+
+
+
+
+<div class="quote">
+
+
+<div class="quote-main">
+
+I Want To Break Free
+
+</div>
+
+
+<div class="quote-author">
+
+The Works · 1984
+
+<br>
+
+But life still goes on/但生活还在继续
+
+</div>
+
+
+</div>
+
+
+
+
+
+<!-- SONG LIST -->
+
+
+<div class="card">
+
+
+<div class="card-title">
+Spread Your Wings
+</div>
+
+
+<div class="card-text">
+News Of The World · 1977
+
+<br>
+Pull yourself together/振作起来啦
+<br>'Cause you know you should do better/因为你知道你值得更好
+
+</div>
+
+
+</div>
+
+
+
+
+
+<div class="card">
+
+
+<div class="card-title">
+Misfire
+</div>
+
+
+<div class="card-text">
+Jazz · 1978
+
+<br>
+Don't you know honey that love's a game？/爱情就像一场游戏
+<br>
+It's always a hit or miss/要么有、要么没有
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+<div class="card">
+
+
+<div class="card-title">
+Need Your Loving Tonight
+
+</div>
+
+
+<div class="card-text">
+
+The Game · 1980
+
+<br>
+I read your letter so many times/我读了你的信、太多遍
+<br>I got your meaning between the lines/我明白你字里行间的意思
+
+</div>
+
+
+</div>
+
+
+
+
+
+<div class="card">
+
+
+<div class="card-title">
+
+If You Can't Beat Them
+
+</div>
+
+
+<div class="card-text">
+
+Jazz · 1978
+
+<br>
+
+Keep your chin up when you're feeling lonely/别低头、皇冠会掉
+<br>Don't let them get you down/坏人会笑
+
+</div>
+
+
+</div>
+
+
+
+
+
+<div class="card">
+
+
+<div class="card-title">
+
+In Only Seven Days
+
+</div>
+
+
+<div class="card-text">
+
+Jazz · 1978
+
+<br>
+
+I'm so sad alone/我一个人好伤心呀！
+
+</div>
+
+
+</div>
+
+
+
+
+
+<div class="card">
+
+
+<div class="card-title">
+
+Back Chat
+
+</div>
+
+
+<div class="card-text">
+
+Hot Space · 1982
+
+<br>
+
+Fat chance I have of making a romance<br>我不可能和你搞罗曼蒂克！
+
+</div>
+
+
+</div>
+
+
+
+
+
+<div class="card">
+
+
+<div class="card-title">
+
+Cool Cat
+
+</div>
+
+
+<div class="card-text">
+
+Hot Space · 1982
+
+<br>
+
+Messing with the beat of my heart/搞乱我的心跳
+
+</div>
+
+
+</div>
+
+
+
+<div class="card">
+
+
+<div class="card-title">
+
+Under Pressure
+
+</div>
+
+
+<div class="card-text">
+
+Hot Space · 1982
+
+<br>
+
+Why can't we give love that one more chance?<br>我们就不能再给爱一次机会？
+
+</div>
+
+
+</div>
+
+
+
+
+<div class="card">
+
+
+<div class="card-title">
+
+Friends Will Be Friends
+
+</div>
+
+
+<div class="card-text">
+
+A Kind Of Magic · 1986
+
+<br>
+
+When you're in need of love, they give you care and attention
+<br>当你需要爱，ta们会给你关心与照料
+</div>
+
+
+</div>
+
+
+
+
+<div class="card">
+
+
+<div class="card-title">
+
+One Year Of Love
+
+</div>
+
+
+<div class="card-text">
+
+A Kind Of Magic · 1986
+
+<br>
+
+One sentimental moment in your arms
+    <br>在你怀里、多情的一瞬间
+  <br>Is like a shooting star right through my heart
+    <br>就像一颗流星、划过我的心
+</div>
+
+
+</div>
+
+
+
+<div class="card">
+
+
+<div class="card-title">
+
+Who Needs You
+
+</div>
+
+
+<div class="card-text">
+
+News Of The World · 1977
+
+<br>
+
+When I met you, you were always charming
+<br>当我刚遇见你时、你总那么有魅力
+<br>Couldn't sleep at night 'til you were mine
+<br>我彻夜难眠、直到你成为了我的
+</div>
+
+
+</div>
+
+
+
+<div class="card">
+
+
+<div class="card-title">
+
+My Baby Does Me
+
+</div>
+
+
+<div class="card-text">
+
+The Miracle · 1989
+
+<br>
+
+She winds me up then lets me go
+    <br>她惹了我、又让我走
+<br>Turns me on and then tells me no
+    <br>让我兴奋起来又说不可以哦
+</div>
+
+
+</div>
+
+
+
+<div class="card">
+
+
+<div class="card-title">
+
+My Life Has Been Saved
+
+</div>
+
+
+<div class="card-text">
+
+Made In Heaven · 1995
+
+<br>
+
+I read it in the papers
+  <br>我在报纸上读到
+<br>There's death on every page
+<br>每一页都有死亡的消息
+</div>
+
+
+</div>
+
+
+</div>
+<!-- ================= SONGWRITER CONTINUED ================= -->
+
+
+<div class="section">
+
+
+<div class="section-title">
+
+此外还有
+
+</div>
+
+
+<div class="section-label">
+
+Written Or Co-written By John Deacon
+
+</div>
+
+
+
+<div class="card">
+
+<div class="card-title">
+
+Don't Try Suicide
+
+</div>
+
+
+<div class="card-text">
+
+The Game · 1980
+
+<br>
+
+Don't try suicide
+<br>别尝试自杀
+<br>Nobody cares
+<br>无人在意
+</div>
+
+</div>
+
+
+
+
+<div class="card">
+
+<div class="card-title">
+
+Rain Must Fall
+
+</div>
+
+
+<div class="card-text">
+
+The Miracle · 1989
+
+<br>
+
+But you have position to call the shots and name the price, honey
+  <br>但宝贝，主动权在你、你完全可以说了算
+<br>
+</div>
+
+</div>
+
+
+
+
+
+<div class="card">
+
+<div class="card-title">
+
+You And I
+
+</div>
+
+
+<div class="card-text">
+
+A Day At The Races · 1976
+
+<br>
+
+But will we be together forever?
+  <br>但是我们会一直在一起吗？
+<br>What will be my love?
+<br>这会是我的爱吗？
+</div>
+
+</div>
+
+
+
+</div>
+
+
+
+
+
+
+
+
+<!-- ================= WORD CLOUD ================= -->
+
+
+<div class="section">
+
+
+<div class="section-title">
+
+而如果我们做个统计
+
+</div>
+
+
+<div class="section-label">
+
+Themes Hidden In His Lyrics 
+
+</div>
+会发现他的歌词背后的“主题词”
+</div>
+
+
+
+<div class="text">
+
+简单的词，可能也给了我们很多想象（造谣）的留白。
+
+
+</div>
+
+
+
+
+<br>
+
+
+
+<div style="
+background:#151515;
+padding:35px;
+text-align:center;
+color:#F5F1EA;
+">
+
+
+<div style="
+font-family:"Times New Roman", "STZhongsong", "华文中宋", "SimSun", "宋体", serif;
+font-size:42px;
+color:#C8A45D;
+">
+
+LOVE
+
+</div>
+
+
+
+<br>
+
+
+<span style="
+font-size:30px;
+font-family:"Times New Roman", "STZhongsong", "华文中宋", "SimSun", "宋体", serif;
+">
+
+FREE
+
+</span>
+
+
+
+&nbsp;&nbsp;
+
+
+
+<span style="
+font-size:22px;
+">
+
+FRIEND
+
+</span>
+
+
+
+
+<br><br>
+
+
+
+
+<span style="
+font-size:26px;
+">
+
+HEART
+
+</span>
+
+
+
+&nbsp;&nbsp;
+
+
+
+<span style="
+font-size:18px;
+">
+
+TIME
+
+</span>
+
+
+
+&nbsp;&nbsp;
+
+
+
+<span style="
+font-size:34px;
+font-family:"Times New Roman", "STZhongsong", "华文中宋", "SimSun", "宋体", serif;
+">
+
+LIFE
+
+</span>
+
+
+
+
+<br><br>
+
+
+
+
+<span style="
+font-size:20px;
+">
+
+DREAM
+
+</span>
+
+
+&nbsp;&nbsp;
+
+
+
+<span style="
+font-size:32px;
+">
+
+TOGETHER
+
+</span>
+
+
+
+
+<br><br>
+
+
+
+
+<span style="
+font-size:21px;
+">
+
+HOME
+
+</span>
+
+
+
+&nbsp;&nbsp;
+
+
+
+<span style="
+font-size:28px;
+">
+
+YOU
+
+</span>
+
+
+
+&nbsp;&nbsp;
+
+
+
+<span style="
+font-size:19px;
+">
+
+CHANGE
+
+</span>
+
+
+
+
+<br><br>
+
+
+
+
+<span style="
+font-size:25px;
+color:#C8A45D;
+">
+
+HOPE
+
+</span>
+
+
+</div>
+
+
+
+
+<br>
+
+
+
+<div class="text">
+
+在贝斯旋律之下，他总会写这些主题的歌词。我们不会知道为什么，也不知道他心里所想。但幸好，音乐是一个有主观视角的东西，让我们有自己的解读。:-)
+
+</div>
+
+
+
+</div>
+
+
+
+
+
+
+
+<!-- ================= FUN FACTS ================= -->
+
+
+<div class="section">
+
+
+<div class="section-title">
+
+关于炯迪肯的17件事
+
+</div>
+
+
+<div class="section-label">
+
+让我们看看他
+
+
+</div>
+
+
+
+
+
+
+<div class="card">
+
+
+<div class="card-title">
+
+01 · 第一把吉他
+
+</div>
+
+
+<div class="card-text">
+
+在他14岁左右的时候，
+他送报纸攒了点钱，
+买了自己的第一把木吉他。
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+<div class="card">
+
+
+<div class="card-title">
+
+02 · 第一支乐队
+
+</div>
+
+
+<div class="card-text">
+
+在加入皇后乐队之前，
+他在“反对者”这个乐队
+弹节奏吉他。
+</div>
+
+
+</div>
+
+
+
+
+
+
+<div class="card">
+
+
+<div class="card-title">
+
+03 · 他找到贝斯了！
+
+</div>
+
+
+<div class="card-text">
+
+之后他转而成为了贝斯手，
+用他的第一把ECO贝斯。
+</div>
+
+
+</div>
+
+
+
+
+
+
+<div class="card">
+
+
+<div class="card-title">
+
+04 · 最安静
+
+</div>
+
+
+<div class="card-text">
+
+在皇后乐队的成员里
+他是那个“最内敛的”。
+
+但他其实很有激情啦。（弗莱迪认证）
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+<div class="card">
+
+
+<div class="card-title">
+
+05 · 皇后乐队的锚
+
+</div>
+
+
+<div class="card-text">
+
+弗莱迪·墨丘利曾经说约翰·迪肯就是皇后乐队的锚。
+</div>
+
+
+</div>
+
+
+
+
+
+
+<div class="card">
+
+
+<div class="card-title">
+
+06 · 迪基放大器
+
+</div>
+
+
+<div class="card-text">
+
+迪小肯用他的专业知识做了个吉他音箱，
+让布莱恩和他的绝世红有了更棒的音色。
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+<div class="card">
+
+
+<div class="card-title">
+
+07 · 不止贝斯
+
+</div>
+
+
+<div class="card-text">
+
+约翰·迪肯还会弹吉他、
+钢琴、键盘和低音提琴。
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+<div class="card">
+
+
+<div class="card-title">
+
+08 · 钢琴
+
+</div>
+
+
+<div class="card-text">
+
+"You're My Best Friend"
+中的钢琴部分，是迪肯自己弹奏的。
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+<div class="card">
+
+
+<div class="card-title">
+
+09 · 迪小肯吉他手时候
+
+</div>
+
+
+<div class="card-text">
+
+在 "Back Chat"中，
+迪肯弹了节奏吉他部分。
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+<div class="card">
+
+
+<div class="card-title">
+
+10 ·低音提琴
+
+</div>
+
+
+<div class="card-text">
+
+在布莱恩·梅的'39里，他为之学习并弹奏了低音提琴。
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+<div class="card">
+
+
+<div class="card-title">
+
+11 · 怪怪的幽默感。
+
+</div>
+
+
+<div class="card-text">
+
+他其实有点诡异的幽默感，自称会为那些别人根本不觉得好笑的东西发笑。
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+<div class="card">
+
+
+<div class="card-title">
+
+12 · 花生
+
+</div>
+
+
+<div class="card-text">
+
+在布莱恩·梅弹solo的时候，
+迪小肯曾经会往他的卷毛脑袋里丢花生。
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+<div class="card">
+
+
+<div class="card-title">
+
+13 · 科技狂人
+
+</div>
+
+
+<div class="card-text">
+
+他非常喜欢电子科技之类的玩意，
+布莱恩曾说“他看见带旋钮和按键的东西就会特别开心”。
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+<div class="card">
+
+
+<div class="card-title">
+
+14 · 早起的鸟儿
+
+</div>
+
+
+<div class="card-text">
+
+据工作人员所说，
+约翰·迪肯总是非常守时，
+并且总在其他人磨蹭着收拾好之前，就已经准备好了。
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+<div class="card">
+
+
+<div class="card-title">
+
+15 · 皇后之外
+
+</div>
+
+
+<div class="card-text">
+
+他也曾为埃尔顿·约翰的作品参与演奏。
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+<div class="card">
+
+
+<div class="card-title">
+
+16 ·最后一次重聚
+
+</div>
+
+
+<div class="card-text">
+
+在1997年，
+约翰·迪肯和皇后乐队的成员们再聚首，最后一次参与录制了布莱恩·梅纪念主唱弗莱迪·墨丘利的作品，"No-One but You (Only the Good Die Young)".
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+<div class="card">
+
+
+<div class="card-title">
+
+17 · 也不只是个贝斯手（他还管钱）
+
+</div>
+
+
+<div class="card-text">
+
+“如果我只是个贝斯手的话
+  我肯定是不满足的。”
+<br><br>
+
+他想要在乐队的音乐、各种决策，还有方向，之类的很多层面上做出贡献。
+</div>
+
+
+</div>
+
+
+
+
+</div>
+
+
+
+
+
+
+
+
+<!-- ================= FINAL QUOTE ================= -->
+
+
+<div class="section">
+
+
+<div class="quote">
+
+
+<div class="quote-main">
+
+"John Deacon is the anchor of Queen."
+
+</div>
+
+
+<div class="quote-author">
+
+— Freddie Mercury 
+
+</div>
+
+
+
+</div>
+
+
+
+</div>
+
+
+
+
+
+
+
+<!-- ================= END ================= -->
+
+
+<div class="cover">
+
+
+<a href="https://www.picgo.net/image/John-Deacon-by-Neal-Preston-Queen-Prod-cffb874708b-690x478.4vI1x2"><img src="https://origin.picgo.net/2026/07/21/John_Deacon_by_Neal_Preston_Queen_Prod_cffb874708b_690x47864f83f8b7aec12c2.jpg" alt="John Deacon by Neal Preston Queen Prod cffb874708b 690x478" border="0"></a>
+
+src="PICGO_URL_FINAL"
+
+alt="John Deacon">
+
+
+<div class="main-title"
+style="font-size:32px;">
+
+祝炯迪肯74岁生日快乐！
+</div>
+
+
+
+
+<div class="subtitle">
+
+为你的音乐
+和你带来的记忆
+
+</div>
+
+
+
+
+<div class="date">
+
+HAPPY BIRTHDAY · AUGUST 19, 1951
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+</div>
+
+
+
+<!-- Created for someone special -->
+
+<div class="easter-egg">for someone special.</div>
+
+</body>
+
+</html>
