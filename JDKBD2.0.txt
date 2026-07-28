@@ -313,7 +313,7 @@ body {
 
 
 <!-- ================= COVER ================= -->
-
+<a href="https://www.picgo.net/image/p22bassist.4qWo4W"><img src="https://origin.picgo.net/2026/07/20/p22bassist200b2fb73201263a.jpeg" alt="p22bassist" border="0"></a>
 
 <div class="cover">
 
