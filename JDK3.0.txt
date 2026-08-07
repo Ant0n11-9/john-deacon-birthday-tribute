@@ -651,7 +651,7 @@ The Opposition 反对派
 
 <div class="timeline-year">
 
-The Bass Journey他开始贝斯了
+The Bass Journey 他开始贝斯了
 
 </div>
 
@@ -2320,7 +2320,7 @@ HOPE
 <div class="card-text">
 
 之后他转而成为了贝斯手，
-用他的第一把ECO贝斯。
+用他的第一把EKO贝斯。
 </div>
 
 
@@ -2786,7 +2786,7 @@ HAPPY BIRTHDAY · AUGUST 19, 1951
 
 <!-- Created for someone special -->
 
-<div class="easter-egg">for someone special.</div>
+<div class="easter-egg">给你</div>
 
 </body>
 
